@@ -2,9 +2,11 @@
     <NuxtLayout>
         <NuxtPage />
     </NuxtLayout>
-    <ClosingPopup />
+    <ClientOnly>
+        <Snowfall />
+    </ClientOnly>
 </template>
 
 <script setup lang="ts">
-import ClosingPopup from '~/components/layout/ClosingPopup.vue';
+import Snowfall from '~/components/layout/Snowfall.vue';
 </script>

@@ -15,7 +15,7 @@ export default defineNuxtConfig({
             meta: [
                 { name: 'robots', content: 'index, follow' },
                 { name: 'format-detection', content: 'telephone=no' },
-                { name: 'theme-color', content: '#ff604d' },
+                { name: 'theme-color', content: '#ffffff' },
                 {
                     name: 'google-site-verification',
                     content: 'wRbcABe2fWsfrbSGOOPp-fupnNioCRISm3HmHUPS-GM',
@@ -29,10 +29,6 @@ export default defineNuxtConfig({
     },
     routeRules: {
         '/': { prerender: true },
-        '/billets': { prerender: true },
-        '/informations': { prerender: true },
         '/historique': { prerender: true },
-        '/artistes': { prerender: true },
-        '/artistes/**': { prerender: true },
     },
 });
