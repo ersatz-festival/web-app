@@ -2,6 +2,12 @@
 
 Web App of Ersatz Festival to display general information about the festival.
 
+## Galerie
+
+Les photos optimisées et leurs miniatures sont stockées dans `public/galerie/`.
+Le fichier `assets/data/galerie.json` contient leur année, les crédits et les dimensions. Leur ordre est mélangé à chaque visite.
+Les fichiers placés dans `dist/` ne sont pas des sources : ce dossier est généré lors du build.
+
 ## Architecture
 
 We use the Nuxt Framework to develop a full static application hosted on Github Pages. For now, we don't need any backend as we only display general, static information and Github Pages is free.

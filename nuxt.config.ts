@@ -29,6 +29,7 @@ export default defineNuxtConfig({
     },
     routeRules: {
         '/': { prerender: true },
+        '/galerie': { prerender: true },
         '/historique': { prerender: true },
     },
 });
