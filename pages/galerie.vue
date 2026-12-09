@@ -82,7 +82,7 @@ const filters: YearFilter[] = ['Toutes', ...new Set(photos.map((photo) => photo.
 const selectedYear = ref<YearFilter>('Toutes');
 const shuffledPhotos = shallowRef(photos);
 const filteredPhotos = computed(() =>
-    shuffledPhotos.value.filter((photo) => selectedYear.value === 'Toutes' || photo.year === selectedYear.value),
+    shuffledPhotos.value.filter((photo) => selectedYear.value === 'Toutes' || photo.year === selectedYear.value)
 );
 const selectedIndex = ref<number | null>(null);
 const selectedPhoto = computed(() => (selectedIndex.value === null ? null : filteredPhotos.value[selectedIndex.value]));
