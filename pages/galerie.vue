@@ -54,7 +54,7 @@
                     ×
                 </button>
                 <button type="button" class="lightbox-previous" aria-label="Photo précédente" @click="movePhoto(-1)">‹</button>
-                <figure class="lightbox-figure">
+                <figure class="lightbox-figure" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
                     <img
                         :src="`/galerie/${selectedPhoto.file}`"
                         :alt="`Ersatz Festival ${selectedPhoto.year}, photo de ${selectedPhoto.photographer}`"
@@ -106,6 +106,22 @@ async function openPhoto(index: number) {
 function movePhoto(direction: number) {
     if (selectedIndex.value === null) return;
     selectedIndex.value = (selectedIndex.value + direction + filteredPhotos.value.length) % filteredPhotos.value.length;
+}
+
+let touchStart: { x: number; y: number } | null = null;
+
+function onTouchStart(event: TouchEvent) {
+    const touch = event.changedTouches[0];
+    touchStart = { x: touch.clientX, y: touch.clientY };
+}
+
+function onTouchEnd(event: TouchEvent) {
+    if (!touchStart) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - touchStart.x;
+    const dy = touch.clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) movePhoto(dx > 0 ? -1 : 1);
 }
 
 function onKeydown(event: KeyboardEvent) {
@@ -232,5 +248,27 @@ useHead({
     top: 50%;
     right: 0;
     transform: translateY(-50%);
+}
+
+@media (max-width: 639px) {
+    .lightbox {
+        padding: 0 0 1rem;
+    }
+
+    .lightbox-previous,
+    .lightbox-next {
+        bottom: 0.5rem;
+        transform: none;
+        top: auto;
+    }
+
+    .lightbox-previous {
+        left: 0.5rem;
+    }
+
+    .lightbox-next {
+        right: 0.5rem;
+        left: auto;
+    }
 }
 </style>
