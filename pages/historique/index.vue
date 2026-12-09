@@ -23,19 +23,43 @@
 import { useHead } from '#imports';
 
 useHead({
-    title: 'Historique | Ersatz Festival 2026',
+    title: 'Historique | Ersatz Festival',
     meta: [
         {
             name: 'description',
             content: 'Retour sur les éditions précédentes de Ersatz Festival depuis 2020.',
         },
         { property: 'og:title', content: 'Historique | Ersatz Festival' },
-        { property: 'og:image', content: 'https://ersatzfestival.ch/ersatz2026.jpg' },
+        { property: 'og:image', content: 'https://ersatzfestival.ch/logo.png' },
         { property: 'og:url', content: 'https://ersatzfestival.ch/historique' },
     ],
 });
 
 const editions = [
+    {
+        year: 2026,
+        artists: [
+            'Bliss!',
+            'Godasse',
+            'Suicide Catdoors',
+            'Clebs',
+            'S.G.A.T.V.',
+            'Erreurjean',
+            'Leyla',
+            'Nana',
+            'Moictani',
+            '24Kiara',
+            'Chaufau',
+            'Ultramoderne',
+            'OK.Croquette b2b Darjeeling',
+            'U4F',
+            'Noah Vessaz',
+            'Lucie',
+            'Owni',
+            'Bëtise',
+            'Lily Gasc',
+        ],
+    },
     {
         year: 2025,
         artists: [

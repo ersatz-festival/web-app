@@ -1,12 +1,12 @@
 @import 'tailwindcss';
 
 @theme {
-    --color-bg: #ededed;
-    --color-ink: #1a1a1a;
-    --color-primary: #ff604d;
-    --color-primary-hover: #e84b38;
-    --color-muted: #6b6b6b;
-    --color-line: #ff604d;
+    --color-bg: #ffffff;
+    --color-ink: #f37420;
+    --color-primary: #f37420;
+    --color-primary-hover: #d9620f;
+    --color-muted: color-mix(in srgb, #f37420 75%, #ffffff);
+    --color-line: #f37420;
 
     --font-display: 'Nanti', sans-serif;
     --font-sans: 'Nanti', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
