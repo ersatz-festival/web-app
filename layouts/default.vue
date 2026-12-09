@@ -9,7 +9,7 @@
                         class="block h-auto w-auto max-w-full max-h-48 sm:max-h-72 md:max-h-96 object-contain"
                     />
                 </NuxtLink>
-                <nav class="mt-2 flex gap-8 text-sm sm:text-lg uppercase">
+                <nav class="mt-2 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm sm:text-lg uppercase">
                     <NuxtLink
                         v-for="link in links"
                         :key="link.to"
@@ -66,6 +66,7 @@ const route = useRoute();
 
 const links = [
     { name: 'Accueil', to: '/' },
+    { name: 'Galerie', to: '/galerie' },
     { name: 'Historique', to: '/historique' },
 ];
 </script>
